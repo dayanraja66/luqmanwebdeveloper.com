@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raja Luqman Ali | Web Developer & Digital Marketer</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f5f7fa;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background: #0A2540;
+    color: white;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 42px;
+}
+
+header p {
+    font-size: 18px;
+    max-width: 720px;
+    margin: auto;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 30px;
+    background: #00E676;
+    color: #0A2540;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: white;
+    color: #0A2540;
+    transform: translateY(-3px);
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+section h2 {
+    font-size: 32px;
+    color: #0A2540;
+}
+
+section p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* SERVICES */
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 35px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+    color: #00E676;
+}
+
+/* FOOTER */
+footer {
+    background: #0A2540;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+/* WHATSAPP FLOATING BUTTON */
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #25D366;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 32px;
+    line-height: 60px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    z-index: 1000;
+    animation: pulse 1.8s infinite;
+    transition: transform 0.3s ease;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.15);
+}
+
+/* PULSE ANIMATION */
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(37,211,102,0.7); }
+    70% { box-shadow: 0 0 0 20px rgba(37,211,102,0); }
+    100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Raja Luqman Ali</h1>
+    <p>Professional Web Developer, Game Designer & Digital Marketing Ads Specialist delivering modern, high-impact digital solutions.</p>
+    <a href="#contact" class="btn">Contact Me</a>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>
+        I am Raja Luqman Ali, a professional Web Developer, Game Designer, and Digital Marketing Ads Specialist.
+        I build modern, responsive websites and run result-driven ad campaigns that help brands grow online.
+    </p>
+</section>
+
+<section>
+    <h2>My Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>
+                Clean, fast, and modern websites designed to convert visitors into customers.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Game Designing</h3>
+            <p>
+                Creative and engaging game designs with smooth UI and interactive experiences.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Digital Marketing</h3>
+            <p>
+                Facebook ads and digital marketing strategies focused on leads and sales.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p><strong>Mobile:</strong> 0333-5901104</p>
+    <p><strong>WhatsApp:</strong> 0324-5031193</p>
+    <p><strong>Facebook:</strong> facebook.com/raja.luqman.31</p>
+</section>
+
+<footer>
+    © 2026 Raja Luqman Ali | All Rights Reserved
+</footer>
+
+<!-- WHATSAPP BUTTON -->
+<a href="https://wa.me/923245031193" class="whatsapp-float" target="_blank">💬</a>
+
+</body>
+</html>
